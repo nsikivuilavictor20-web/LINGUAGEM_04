@@ -1,0 +1,85 @@
+{
+  "Utilizadores": [
+    {
+      "Usuario": "admin",
+      "Senha": "1234",
+      "Nivel": "Administrador",
+      "Id": 1
+    },
+    {
+      "Usuario": "victor",
+      "Senha": "1234",
+      "Nivel": "Operador",
+      "Id": 2
+    }
+  ],
+  "Membros": [
+    {
+      "Nome": "ana",
+      "Endereco": "cn",
+      "Secao": 1,
+      "DataNascido": "2020-01-20T00:00:00",
+      "EncarregadoId": 1,
+      "Id": 2
+    },
+    {
+      "Nome": "antonio",
+      "Endereco": "dunga",
+      "Secao": 1,
+      "DataNascido": "2020-01-01T00:00:00",
+      "EncarregadoId": 2,
+      "Id": 3
+    },
+    {
+      "Nome": "Henriques Gabriel",
+      "Endereco": "Bº Bem-vindo",
+      "Secao": 5,
+      "DataNascido": "1997-01-11T00:00:00",
+      "EncarregadoId": null,
+      "Id": 4
+    },
+    {
+      "Nome": "Vata António",
+      "Endereco": "Bº Candombe novo",
+      "Secao": 2,
+      "DataNascido": "2014-05-25T00:00:00",
+      "EncarregadoId": 3,
+      "Id": 5
+    }
+  ],
+  "Actividades": [
+    {
+      "Titulo": "acampamento",
+      "Descricao": "jkfdgfgf",
+      "Local": "negage",
+      "Estado": "Planeada",
+      "Data": "2026-11-11T00:00:00",
+      "Id": 1
+    },
+    {
+      "Titulo": "caminhada",
+      "Descricao": "capacitar o corpo",
+      "Local": "aldeia kibianga",
+      "Estado": "Em curso",
+      "Data": "2026-02-14T00:00:00",
+      "Id": 2
+    }
+  ],
+  "Encarregados": [
+    {
+      "Nome": "sofia",
+      "Telefone": "933934546",
+      "Id": 1
+    },
+    {
+      "Nome": "ana",
+      "Telefone": "944227559",
+      "Id": 2
+    },
+    {
+      "Nome": "António Vata",
+      "Telefone": "941148663",
+      "Id": 3
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+C:\Users\TUDO PASSA\Desktop\AppEscuteiros\AppEscuteiros\bin\Debug\AppEscuteiros.exe.config
+C:\Users\TUDO PASSA\Desktop\AppEscuteiros\AppEscuteiros\bin\Debug\AppEscuteiros.exe
+C:\Users\TUDO PASSA\Desktop\AppEscuteiros\AppEscuteiros\bin\Debug\AppEscuteiros.pdb
+C:\Users\TUDO PASSA\Desktop\AppEscuteiros\AppEscuteiros\bin\Debug\Newtonsoft.Json.dll
+C:\Users\TUDO PASSA\Desktop\AppEscuteiros\AppEscuteiros\bin\Debug\StreamJsonRpc.dll
+C:\Users\TUDO PASSA\Desktop\AppEscuteiros\AppEscuteiros\bin\Debug\Newtonsoft.Json.pdb
+C:\Users\TUDO PASSA\Desktop\AppEscuteiros\AppEscuteiros\bin\Debug\Newtonsoft.Json.xml
+C:\Users\TUDO PASSA\Desktop\AppEscuteiros\AppEscuteiros\bin\Debug\ru\StreamJsonRpc.resources.dll
+C:\Users\TUDO PASSA\Desktop\AppEscuteiros\AppEscuteiros\obj\Debug\AppEscuteiros.csproj.CoreCompileInputs.cache
+C:\Users\TUDO PASSA\Desktop\AppEscuteiros\AppEscuteiros\obj\Debug\AppEscuteiros.csproj.CopyComplete
+C:\Users\TUDO PASSA\Desktop\AppEscuteiros\AppEscuteiros\obj\Debug\AppEscuteiros.exe
+C:\Users\TUDO PASSA\Desktop\AppEscuteiros\AppEscuteiros\obj\Debug\AppEscuteiros.pdb
